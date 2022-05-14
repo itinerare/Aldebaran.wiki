@@ -10,6 +10,7 @@ Additionally, the tests are not all-encompassing. Some things must be manually t
 - Sort behaves as expected
 - General aesthetics are functional/as expected/UI elements are visually clear in both desktop and mobile views
 - Two-factor authentication
+- Backups work as expected
 
 # Running Tests
 ## Setup
