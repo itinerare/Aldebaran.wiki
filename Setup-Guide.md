@@ -4,11 +4,9 @@ Before performing setup, you should familiarize yourself with Aldebaran's requir
 
 For a web host, you will require:
 
-- PHP 7.4
+- PHP 8.1 (Current version as of the time of writing)
 - MySQL (or equivalent)
 - SSH Access
-
-Note that you need PHP 7.4 **specifically**; a later version has no guarantee of working.
 
 If you run Aldebaran on your own machine/locally, you will not need SSH access. You will, however, still need the rest of the requirements. You will also not be able to access your site except via your local network (Wi-Fi, etc.)
 
@@ -23,7 +21,7 @@ For either local or web hosting, you will need:
 
 If installing locally:
 
-- [XAMPP](https://www.apachefriends.org/index.html) (if using Windows)-- Note that you must download a version with PHP 7.4 specifically
+- [XAMPP](https://www.apachefriends.org/index.html) (if using Windows)
 
 If installing on a web host:
 
