@@ -477,8 +477,62 @@ MAIL_ENCRYPTION=ssl
 ```
 
 If you have 2FA enabled for the account, you will need to generate an [app-specific password](https://myaccount.google.com/apppasswords) for the purpose. You will also need to ensure that SMTP is enabled for the Gmail account.
+#### ReCaptcha Setup (Required)
 
-Now, use an FTP client (WinSCP if following the recommendations) to upload this file to the `www` directory of your site. **Note that this is the only file that should be added or modified this way; all other files must be modified locally and pushed to the server with git.**
+You will need to obtain secret and site keys from Google [here](https://www.google.com/recaptcha/admin). You will need to use the **v3** version. 
+
+Add the following to your .env file, substituting in your site key and secret:
+
+```
+RECAPTCHAV3_SITEKEY=
+RECAPTCHAV3_SECRET=
+```
+
+#### Thum.io Setup (Optional)
+
+Your ID and key can be obtained by signing up [here](https://www.thum.io), navigating to [keys](https://www.thum.io/admin/keys), and creating a key using "MD5 (Most Secure)". You will need to provide a "password" for the secret key; it's recommended to make this a strong, random password in its own right.
+
+Add the following to your .env file, substituting in the relevant information:
+
+```
+THUM_IO_ID=(Key ID)
+THUM_IO_KEY=(Secret Key)
+```
+
+#### Backup Configuration (Optional)
+
+Add the following to your .env file, substituting in the relevant information (key ID and secret key):
+
+```
+BACKUP_NOTIFICATION_ADDRESS=(email address. can leave out and specify directly in config file if desired)
+BACKUP_ARCHIVE_PASSWORD=(optional, but recommended; a strong password (careful of special symbols that may cause issues!) that enables encryption of backups. some server environments may not support encryption effectively (i.e. worked in local testing but not on DH) however)
+DROPBOX_TOKEN=(only required for Dropbox support)
+``` 
+
+##### Dropbox Setup (Optional)
+
+To get an access token, you'll need to create a Dropbox app [here](https://www.dropbox.com/developers/apps). Once you've logged in and clicked the "Create App" button:
+
+- Choose "Scoped Access"
+- Choose "App Folder"
+- Give it a unique and descriptive name; you can use this one app for multiple sites/backups if you wish, so you may want this to be fairly general
+- Create the app
+
+This will make an app "in development" of which you are the sole user. You can leave this as-is in perpetuity. Once the app itself is created, navigate to the "permissions" tab, and check:
+
+- files.metadata.write
+- files.metadata.read
+- files.content.write
+- files.content.read
+
+and save these permissions. This is necessary for the app to read and write backups in its folder. Next, navigate back to the settings tab.
+
+- Under "Access Token Expiration", select "No expiration"
+- Click "Generate" under "Generated access token"
+
+This access token is what you'll use to connect your site to Dropbox.
+
+Once you are finished setting up your .env file, use an FTP client (WinSCP if following the recommendations) to upload this file to the `www` directory of your site. **Note that this is the only file that should be added or modified this way; all other files must be modified locally and pushed to the server with git.**
 
 You can also edit the .env file directly on the server by using `nano .env` in your SSH client.
 
