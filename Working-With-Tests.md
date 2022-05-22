@@ -82,6 +82,8 @@ These relate to editing site data, and are categorized down further by gallery- 
 #### Gallery Data
 - **DataGalleryPieceImageTest**
     - Tests creation and editing of piece images.
+- **DataGalleryPieceLiteratureTest**
+    - Tests creation and editing of piece literatures.
 - **DataGalleryPieceTest**
     - Tests creation and editing of pieces.
 - **DataGalleryProgramTest**
