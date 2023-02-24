@@ -15,7 +15,7 @@ Note that the instructions for the local portions of setup assume a Windows envi
 ## Software
 
 For either local or web hosting, you will need:
-- A git client. [Sourcetree](https://www.sourcetreeapp.com/) is recommended for those new to git, but which one you use does not matter so long as you use one. **You must use git or no support will be provided regarding updates, etc.**
+- A git client. [Sourcetree](https://www.sourcetreeapp.com/) (and specifically version [3.3.8](https://product-downloads.atlassian.com/software/sourcetree/windows/ga/SourceTreeSetup-3.3.8.exe)) is recommended for those new to git, but which one you use does not matter so long as you use one. **You must use git or no support will be provided regarding updates, etc.**
 - A text editor ([Visual Studio Code](https://code.visualstudio.com/) is recommended)
 - A command line programm (for your computer. On windows, this is Command Prompt or Powershell)
 
