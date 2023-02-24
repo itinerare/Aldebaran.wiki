@@ -231,7 +231,7 @@ Before setting up on a server, you will need:
 - A domain name (I personally recommend [Google Domains](https://domains.google.com) if available in your region)
 - Hosting that fulfills the [requirements](#requirements)
    - [Dreamhost](https://www.dreamhost.com/) is used as the example, as well as some of their documentation for setup; it is a less hands-on but more expensive option
-   - [DigitalOcean](https://www.digitalocean.com) is another more hands-on but cheaper option; see the information re setup on Ubuntu 21.10 [here](https://gist.github.com/itinerare/42baa02dd076091db4525d664013f173) if you wish to go this route, as well as DigitalOcean's own documentation which is robust
+   - [DigitalOcean](https://www.digitalocean.com) is another more hands-on but cheaper option; see the information re setup on Ubuntu 22.04 [here](https://gist.github.com/itinerare/42baa02dd076091db4525d664013f173) if you wish to go this route, as well as DigitalOcean's own documentation which is robust
 
 (Windows) If you have not already, download [PuTTY](https://www.putty.org/) and set it up (see instructions [here](https://help.dreamhost.com/hc/en-us/articles/215464538-How-do-I-configure-PuTTY-))
 
