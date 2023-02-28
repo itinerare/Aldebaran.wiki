@@ -131,6 +131,8 @@ These test public view of general information on the site.
 ### Other Site Function Tests
 These test public access to miscellaneous site functions.
 
+- **EmailContentsTest**
+    - Tests the contents of various emails that site functions can send.
 - **MailingListSubscriberTest**
     - Tests public mailing list view and subscription, verification, and unsubscription.
 
