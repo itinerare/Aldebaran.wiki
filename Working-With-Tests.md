@@ -13,6 +13,7 @@ Additionally, the tests are not all-encompassing. Some things must be manually t
 - Captcha works as expected
     - Note that there is **no visible element** to it.
 - Backups work as expected
+- Emails are formatted as expected
 
 # Running Tests
 ## Setup
@@ -67,6 +68,12 @@ These relate to functions available through the admin panel/only accessible to t
     - Tests creation and editing of changelog entries.
 - **AdminCommissionTest**
     - Tests admin viewing and editing of individual commissions.
+- **AdminMailingListEntryTest**
+    - Tests admin creation and editing of mailing list entries.
+- **AdminMailingListSubscriberKickTest**
+    - Tests admin kicking and banning of mailing list subscribers.
+- **AdminMailingListTest**
+    - Tests admin creation and editing of mailing lists.
 - **AdminQueueTest**
     - Tests admin viewing of commission queues, the ledger, and fee calculation.
 - **AdminSiteImagesTest**
@@ -121,6 +128,12 @@ These test public view of general information on the site.
 - **PageViewTest**
     - Tests public view of text pages.
 
+### Other Site Function Tests
+These test public access to miscellaneous site functions.
+
+- **MailingListSubscriberTest**
+    - Tests public mailing list view and subscription, verification, and unsubscription.
+
 ### Miscellaneous Tests
 These test basic site functionality.
 
@@ -132,7 +145,7 @@ These test basic site functionality.
 # Writing and Modifying Tests
 Depending on the nature of the changes you are making, you may need to add and/or modify existing tests. If the changes you are making necessitate it-- for instance, they change the circumstances under which an operation is performed in a way that impacts an existing test, or add new functionality-- **adding to and/or updating tests *is* required**.
 
-Laravel's documentation for testing can be found [here](https://laravel.com/docs/8.x/testing), with the articles on [HTTP Tests](https://laravel.com/docs/8.x/http-tests) and [Database Testing](https://laravel.com/docs/8.x/database-testing) being most relevant. Aldebaran's tests make extensive use of PHPUnit's features as well, such as data providers, so it's recommended to reference the [PHPUnit documentation](https://phpunit.readthedocs.io/en/9.5/) as well.
+Laravel's documentation for testing can be found [here](https://laravel.com/docs/9.x/testing), with the articles on [HTTP Tests](https://laravel.com/docs/9.x/http-tests) and [Database Testing](https://laravel.com/docs/9.x/database-testing) being most relevant. Aldebaran's tests make extensive use of PHPUnit's features as well, such as data providers, so it's recommended to reference the [PHPUnit documentation](https://phpunit.readthedocs.io/en/9.5/) as well.
 
 You should strive to maintain the existing formatting, naming, etc. conventions. The existing tests are broadly commented to aid in this endeavor as well as test modification itself.
 
