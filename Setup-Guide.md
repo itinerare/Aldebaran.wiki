@@ -427,7 +427,7 @@ DB_PASSWORD=your_server_database_user_password
 BROADCAST_DRIVER=log
 CACHE_DRIVER=file
 FILESYSTEM_DRIVER=local
-QUEUE_CONNECTION=sync
+QUEUE_CONNECTION=database
 SESSION_DRIVER=file
 SESSION_LIFETIME=120
 
@@ -463,7 +463,9 @@ MIX_PUSHER_APP_CLUSTER="${PUSHER_APP_CLUSTER}"
 
 Leave `APP_KEY` blank; it will be generated later.
 
-For mail (optional, currently only used for new commission request notifications), you may use any service you like; for a something small-scale like this, however, you may simply want to use a Gmail account. If so, fill out that portion of the .env file like so:
+#### Mail Setup (Optional)
+
+For mail (optional, currently used for new commission request notifications and mailing lists), you may use any service you like; for a something small-scale like this, however, you may simply want to use a Gmail account. If so, fill out that portion of the .env file like so:
 
 ```
 MAIL_DRIVER=smtp
@@ -475,9 +477,12 @@ MAIL_ENCRYPTION=ssl
 ```
 
 If you have 2FA enabled for the account, you will need to generate an [app-specific password](https://myaccount.google.com/apppasswords) for the purpose. You will also need to ensure that SMTP is enabled for the Gmail account.
-#### ReCaptcha Setup (Required)
 
-You will need to obtain secret and site keys from Google [here](https://www.google.com/recaptcha/admin). You will need to use the **v3** version. 
+If making use of mailing lists, it's **highly recommended** to set up basic queue handling. For more information, see [Queue Setup](Queue-Setup.md).
+
+#### ReCaptcha Setup (Optional)
+
+If using ReCaptcha, you will need to obtain secret and site keys from Google [here](https://www.google.com/recaptcha/admin). You will need to use the **v3** version. 
 
 Add the following to your .env file, substituting in your site key and secret:
 
@@ -580,7 +585,7 @@ As for setting up and editing site data, you may want to edit the following, in 
 - Set up 2FA in account settings
 - Add project(s) for putting pieces in
 - Add tag(s) for pieces
-- Add nedia & programs if desired
+- Add media & programs if desired
 - If using commission-related functions:
    - Add a commission class
    - Add at least one commission category
