@@ -465,7 +465,7 @@ Leave `APP_KEY` blank; it will be generated later.
 
 #### Mail Setup (Optional)
 
-For mail (optional, currently used for new commission request notifications and mailing lists), you may use any service you like; for a something small-scale like this, however, you may simply want to use a Gmail account. If so, fill out that portion of the .env file like so:
+For mail (optional, currently used for new commission request notifications and mailing lists), you may use any service you like; for a something small-scale like this, however, you may simply want to use a Gmail account or other provider which allows sending emails via SMTP. If so, fill out that portion of the .env file like so:
 
 ```
 MAIL_DRIVER=smtp
