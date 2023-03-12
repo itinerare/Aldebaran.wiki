@@ -566,7 +566,9 @@ At this point, you should be able to log into the site with the admin account. B
 
 In your local copy, open up config/app.php in your text editor of choice. The code is commented in detail, so you can read and modify the config as you need. Most settings do not need to be touched since you wrote them in .env, but you may want to edit the timezone to match your own. Note that this must be a PHP-supported time zone-- see [here](https://www.php.net/manual/en/timezones.php) for a list.
 
-It's recommended at this point that you go through `config/Aldebaran/settings.php` and modify it as desired.
+It's recommended at this point that you go through `config/aldebaran/settings.php` and modify it as desired.
+
+If using the commission-related components, it is also recommended that you go through `config/aldebaran/commissions.php` and modify it as desired.
 
 In your Git client, choose the modified files, commit and push them (important: to your server, not GitHub!) with a helpful message. If the hooks have been set up correctly, you should see the effects on the live site after it's done. If not, and there were no errors, you may need to run `php artisan config:clear` in your SSH client.
 
