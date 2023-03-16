@@ -512,7 +512,7 @@ BACKUP_ARCHIVE_PASSWORD=(optional, but recommended; a strong password (careful o
 DROPBOX_TOKEN=(only required for Dropbox support)
 ``` 
 
-##### Dropbox Setup (Optional)
+#### Dropbox Setup (Optional)
 
 To get an access token, you'll need to create a Dropbox app [here](https://www.dropbox.com/developers/apps). Once you've logged in and clicked the "Create App" button:
 
@@ -538,6 +538,9 @@ This access token is what you'll use to connect your site to Dropbox.
 Once you are finished setting up your .env file, use an FTP client (WinSCP if following the recommendations) to upload this file to the `www` directory of your site. **Note that this is the only file that should be added or modified this way; all other files must be modified locally and pushed to the server with git.**
 
 You can also edit the .env file directly on the server by using `nano .env` in your SSH client.
+
+#### Stripe Integration Setup (Optional)
+See [Stripe Setup](Stripe-Setup.md).
 
 ### Setup Commands
 
