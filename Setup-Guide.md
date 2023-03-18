@@ -542,6 +542,9 @@ You can also edit the .env file directly on the server by using `nano .env` in y
 #### Stripe Integration Setup (Optional)
 See [Stripe Setup](Stripe-Setup.md).
 
+#### PayPal Integration Setup (Optional)
+See [PayPal Setup](PayPal-Setup.md).
+
 ### Setup Commands
 
 Now that the files are in place, run the commands to populate the database structure and insert some basic required data.
