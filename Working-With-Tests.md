@@ -14,7 +14,7 @@ Additionally, the tests are not all-encompassing. Some things must be manually t
     - Note that there is **no visible element** to it.
 - Backups work as expected
 - Emails are formatted as expected
-- Stripe integration works as expected
+- Payment processor integrations (Stripe, PayPal) work as expected
 
 # Running Tests
 ## Setup
