@@ -38,10 +38,12 @@ Note that unless testing locally, you should __not__ change the `PAYPAL_MODE` va
 
 ## Configuration
 
-To finish enabling PayPal integration features, find the entry for PayPal in `config/aldebaran/commissions.php`, under "Payment Processors". Ensure that PayPal is enabled as a payment processor overall, and enable the integration features under `integration`.
+To finish enabling PayPal integration features, find the entry for PayPal in `config/aldebaran/commissions.php`, under "Payment Processors". Ensure that PayPal is enabled as a payment processor overall, and enable the integration features under `integration`. If desired, set a business name to be applied to sent invoices here as well.
 
 As with inital setup, commit the config file changes in your Git client and push them to your server. If the hooks have been set up correctly, you should see the effects on the live site after it's done. If not, and there were no errors, you may need to run `php artisan optimize` once or twice in your SSH client.
 
 In your site's admin panel, if you have pre-existing commission classes, ensure that you supply at minimum a product name and category to be used on outgoing invoices. You can also customize this per commission category, type, and individual commission if you so desire, but as the class' information is used if none of those are set, it's required to do so here. You may also set a product description if desired.
+
+You should also set a logo image under Site Images if desired. Note that you may need to hard refresh for it to appear due to browser caching.
 
 From there, you should be able to send invoices for payments for any commissions using PayPal as their payment processor via Aldebaran, and PayPal should in turn inform it when those invoices are paid!
