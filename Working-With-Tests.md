@@ -9,7 +9,7 @@ Additionally, the tests are not all-encompassing. Some things must be manually t
 - Processed images are as expected, visually; image processing itself is tested for errors
 - Sort behaves as expected
 - General aesthetics are functional/as expected/UI elements are visually clear in both desktop and mobile views
-- Two-factor authentication
+- Two-factor authentication works as expected
 - Captcha works as expected
     - Note that there is **no visible element** to it.
 - Backups work as expected
@@ -77,6 +77,8 @@ These relate to functions available through the admin panel/only accessible to t
     - Tests admin creation and editing of mailing lists.
 - **AdminQueueTest**
     - Tests admin viewing of commission queues, the ledger, and fee calculation.
+- **AdminQuoteTest**
+    - Tests admin viewing and editing of individual quotes.
 - **AdminSiteImagesTest**
     - Tests uploading of site images.
 - **AdminSiteSettingsTest**
@@ -116,6 +118,8 @@ These relate to viewing public-facing commission info and submitting commission 
     - Tests viewing and submitting the commission request form as well as viewing commissions.
 - **CommissionInfoTest**
     - Tests viewing commission and commission type info, example galleries, terms of service, public-facing queue, and custom pages related to commission classes.
+- **CommissionQuoteFormTest**
+    - Tests viewing and submitting the quote request form as well as viewing quotes.
 
 ### View Tests
 These test public view of general information on the site.
