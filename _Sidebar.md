@@ -2,4 +2,4 @@
     - [[Queue Setup]]
     - Payment Processor Integration:
         - [[Stripe Setup]]
-        - [[Paypal Setup]]
+        - [[PayPal Setup]]
