@@ -7,6 +7,7 @@ Note that it may take some time to run the full test suite; this is why running 
 
 Additionally, the tests are not all-encompassing. Some things must be manually tested and/or verified as a consequence of how tests are run. The current list of these is as follows:
 - Processed images are as expected, visually; image processing itself is tested for errors
+    - Video thumbnail generation works as expected
 - Sort behaves as expected
 - General aesthetics are functional/as expected/UI elements are visually clear in both desktop and mobile views
 - Two-factor authentication works as expected
